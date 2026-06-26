@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database files (local state)
+*.db
+*.sqlite
+*.sqlite3
+
+# Local configuration and API secrets
+.env
+api.env
+*.env
+
+# VS Code settings
+.vscode/
